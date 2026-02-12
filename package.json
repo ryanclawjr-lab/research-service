@@ -1,0 +1,17 @@
+{
+  "name": "research-service",
+  "version": "1.0.0",
+  "description": "x402 Research & Summarization API - Web research, content synthesis, and competitive analysis",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["research", "summarization", "analysis", "x402"],
+  "author": "Hawkeye Agent",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "x402-express": "^1.1.0"
+  }
+}
